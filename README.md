@@ -10,9 +10,9 @@ La traducción se distribuye como **parche IPS**. Necesitas tu propia copia del 
 
 ## Descargas
 
-Versión actual: **[0.9 RC2 — Correcciones del selector y del teclado](https://github.com/johanderohan/magical-vacation-traduccion-es/releases/tag/v0.9-RC2)**.
+Versión actual: **[0.9 RC3 — Espíritus y opciones de intercambio](https://github.com/johanderohan/magical-vacation-traduccion-es/releases/tag/v0.9-RC3)**.
 
-- **[Descargar parche IPS](https://github.com/johanderohan/magical-vacation-traduccion-es/releases/download/v0.9-RC2/Magical.Vacation.ES.0.9-RC2.ips)**.
+- **[Descargar parche IPS](https://github.com/johanderohan/magical-vacation-traduccion-es/releases/download/v0.9-RC3/Magical.Vacation.ES.0.9-RC3.ips)**.
 - [Todas las versiones](https://github.com/johanderohan/magical-vacation-traduccion-es/releases).
 
 ## Estado
@@ -26,6 +26,12 @@ Versión actual: **[0.9 RC2 — Correcciones del selector y del teclado](https:/
 
 Los recuentos incluyen repeticiones y alias; no equivalen al porcentaje de una partida. El segundo cotejo se ha realizado con agentes de IA y no constituye una certificación de revisión humana. Se conservan las autorías y los avisos originales, así como la paleta japonesa opcional «Kan.».
 
+### Novedades de RC3
+
+Las 16 fichas de Espíritus separan la descripción de las fortalezas y debilidades. Se han ajustado 129 ventanas de pago, entrega e intercambio para que se vean las dos opciones y el cursor.
+
+Se revisaron las fichas en gpSP y mGBA. Se probaron 12 ejemplos de opciones en una escena de prueba de mGBA. Falta comprobar las transacciones en su ubicación durante una partida normal.
+
 ### Correcciones de RC2
 
 - **Antigüedad muestra la descripción de Clock**, que reduce la velocidad enemiga. Un error de tabla hacía aparecer la descripción de Fuego en su lugar.
@@ -35,7 +41,7 @@ Los recuentos incluyen repeticiones y alias; no equivalen al porcentaje de una p
 
 ### Pruebas y trabajo pendiente
 
-Comprobados en mGBA para macOS el arranque, las trece opciones del selector, el recorrido inicial de la escuela, una conversación completa, menús, nombre con ñ, variante femenina y guardado/carga en una instancia nueva del núcleo. Se han revisado 22 fichas del bestiario mediante instrumentación de RAM, sin atribuir ese acceso a progreso normal de la partida. El parche aplicado al original produce exactamente la ROM verificada.
+Comprobados en mGBA para Linux el arranque, las trece opciones del selector, el recorrido inicial de la escuela, una conversación completa, menús, nombre con ñ, variante femenina y guardado/carga en una instancia nueva del núcleo. Se han revisado 18 fichas del bestiario mediante instrumentación de RAM, sin atribuir ese acceso a progreso normal de la partida. El parche aplicado al original produce exactamente la ROM verificada.
 
 **Es una candidata de prueba.** Falta una partida completa, los combates y finales en su contexto, ramas opcionales, funciones de enlace y la comprobación en una Steam Deck real. No se ha reproducido el posible bloqueo escolar comunicado en un emulador online; la web y su configuración no pudieron identificarse.
 
@@ -57,7 +63,7 @@ Comprobados en mGBA para macOS el arranque, las trece opciones del selector, el 
 Aplica cada versión sobre el **original japonés**, no sobre una ROM ya traducida. La ROM resultante ocupa 16 MiB y su SHA-256 debe ser:
 
 ```text
-aa8c604dd17fa7d82365832ffecb8381e84699269a002425a2dbc08af11c3ace
+a2bba4d6d83ff35b3af9fb8133977866fb4e977690d008682d80f0b5dacfff74
 ```
 
 Usa el guardado interno del juego y conserva una copia de tu partida. No mezcles estados instantáneos de distintas versiones de la ROM; la compatibilidad de partidas anteriores no está certificada.
